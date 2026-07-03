@@ -1,0 +1,24 @@
+{
+  "name": "foodera",
+  "version": "1.0.0",
+  "description": "Responsive Food Landing Page Template",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "dev": "python -m http.server 8000",
+    "build": "echo 'No build required for static site'"
+  },
+  "keywords": [
+    "food",
+    "landing-page",
+    "responsive",
+    "html5",
+    "css3"
+  ],
+  "author": "Mohan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mohanbaragi009/FoodEra.git"
+  }
+}
